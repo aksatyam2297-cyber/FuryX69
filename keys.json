@@ -41,5 +41,10 @@
     "creator": "CRISSDEV",
     "expiry": 1798996293981,
     "device_id": ""
+  },
+  "FUEGO": {
+    "creator": "FuegoAura",
+    "expiry": 8.640000000179632e+22,
+    "device_id": ""
   }
 }
