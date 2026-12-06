@@ -49,8 +49,9 @@
   },
   "FUEGO": {
     "creator": "FuegoAura",
-    "expiry": 1796538117703,
-    "device_id": ""
+    "expiry": 8640001796462408000,
+    "device_id": "",
+    "banned": false
   },
   "GX09-WWUI-7M8K": {
     "creator": "FuegoAura",
