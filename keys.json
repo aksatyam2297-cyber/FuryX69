@@ -92,5 +92,11 @@
     "expiry": 1796548503518,
     "device_id": "",
     "banned": false
+  },
+  "FUEGOA": {
+    "creator": "FuegoAura",
+    "expiry": 1796548550777,
+    "device_id": "",
+    "banned": false
   }
 }
