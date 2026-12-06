@@ -98,5 +98,11 @@
     "expiry": 1796548550777,
     "device_id": "",
     "banned": false
+  },
+  "AA": {
+    "creator": "FuegoAura",
+    "expiry": 1799140590890,
+    "device_id": "",
+    "banned": false
   }
 }
