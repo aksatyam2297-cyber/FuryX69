@@ -106,9 +106,9 @@
     "banned": false
   },
   "AAA": {
-    "creator": "FuegoAura",
-    "expiry": 1796548964230,
-    "device_id": "edc94f4d9912951f",
-    "banned": false
+    "creator": "BANNED",
+    "expiry": 0,
+    "device_id": "",
+    "banned": true
   }
 }
