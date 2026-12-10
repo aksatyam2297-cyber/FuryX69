@@ -123,5 +123,11 @@
     "expiry": 1799489035015,
     "device_id": "",
     "banned": false
+  },
+  "JAAT": {
+    "creator": "FuegoAura",
+    "expiry": 1799489728032,
+    "device_id": "",
+    "banned": false
   }
 }
